@@ -22,7 +22,7 @@ Lanjutan UTS NLP. Model mengklasifikasikan ulasan berbahasa Indonesia menjadi Po
 | log/umpan_balik.csv | Koreksi pengguna |
 
 ## Instalasi (Python 3.11 atau lebih baru, Windows)
-    git clone <URL-repositori-ini>
+    git clone https://github.com/ikomangartawan/Project_UAS_NLP.git
     cd <folder-repositori>
     python -m venv .venv
     .venv\Scripts\activate
