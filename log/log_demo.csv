@@ -1,0 +1,18 @@
+waktu,teks,prediksi,probabilitas,waktu_respons_ms,versi
+2026-12-25T18:00:13,aplikasinya sangat membantu untuk memesan tiket,Positif,0.9312,33.182,v1
+2026-12-25T18:01:47,bagus tapi sering eror,Positif,0.6335,35.186,v2
+2026-12-25T18:03:28,bagus tepi sering eror,Negatif,0.5319,32.766,v2
+2026-12-25T18:04:39,bagus tapi sering eror,Positif,0.5769,4.419,v2
+2026-12-25T18:58:37,aplikasinya sangat membantu untuk memesan tiket,Positif,0.9348,7.43,v2
+2026-12-25T18:58:37,mudah dipakai dan cepat,Positif,0.8705,1.117,v2
+2026-12-25T18:58:37,terima kasih kai sangat puas,Positif,0.9272,1.804,v2
+2026-12-25T18:58:37,pesan tiket jadi lebih praktis,Positif,0.8799,1.829,v2
+2026-12-25T18:58:37,tampilan baru bagus sekali,Positif,0.8056,1.113,v2
+2026-12-25T18:58:37,tidak bisa login setelah update,Negatif,0.9673,1.393,v2
+2026-12-25T18:58:37,sering keluar sendiri saat dibuka,Negatif,0.7113,1.053,v2
+2026-12-25T18:58:37,gagal terus saat bayar tiket,Negatif,0.7448,1.1,v2
+2026-12-25T18:58:37,kode verifikasi tidak pernah masuk,Negatif,0.8949,1.225,v2
+2026-12-25T18:58:37,aplikasinya lemot banget,Negatif,0.5435,0.99,v2
+2026-12-25T18:58:37,bagus tapi sering eror,Positif,0.5769,1.705,v2
+2026-12-25T18:58:38,tidak buruk juga aplikasinya,Negatif,0.9231,1.158,v2
+2026-12-25T18:58:38,mantap sekali sampai tidak bisa dipakai,Negatif,0.6011,1.74,v2

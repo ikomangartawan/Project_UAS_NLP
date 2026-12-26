@@ -1,0 +1,13 @@
+{
+  "awal": 7311,
+  "setelah_hapus_kosong_dan_netral": 6521,
+  "setelah_hapus_kosong_usai_preprocessing": 6507,
+  "kelompok_konflik_label": 35,
+  "kelompok_seri_dibuang": 9,
+  "data_akhir": 5285,
+  "negatif": 3072,
+  "positif": 2213,
+  "train": 4228,
+  "validation": 528,
+  "test": 529
+}

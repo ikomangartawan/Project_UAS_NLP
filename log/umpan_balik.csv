@@ -1,0 +1,4 @@
+waktu,teks,prediksi,label_benar,versi
+2026-12-25T18:00:13,aplikasinya sangat membantu untuk memesan tiket,Positif,1,v1
+2026-12-25T18:01:47,bagus tapi sering eror,Positif,1,v2
+2026-12-25T18:01:47,bagus tapi sering eror,Positif,0,v2

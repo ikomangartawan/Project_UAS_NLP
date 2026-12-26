@@ -1,0 +1,17 @@
+{
+  "versi": "v2",
+  "seed": 42,
+  "model": "Logistic Regression",
+  "parameter": {
+    "C": 1.0
+  },
+  "ngram": [
+    1,
+    2
+  ],
+  "max_features": 10000,
+  "fitur": 10000,
+  "umpan_balik_dipakai": 2,
+  "python": "3.11.9",
+  "scikit_learn": "1.9.1"
+}
