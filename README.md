@@ -4,6 +4,27 @@ I Komang Artawan (2313231002),
 
 Lanjutan UTS NLP. Model mengklasifikasikan ulasan berbahasa Indonesia menjadi Positif atau Negatif (TF-IDF + Logistic Regression).
 
+**Laporan UAS** mata kuliah Pemrosesan Bahasa Alami (MKP04). Dosen: I Made Anom Mahartha Dinata, S.Kom., M.Kom.
+
+## Tujuan dan kelanjutan UTS
+Membantu pengelola atau pengembang aplikasi KAI memilah keluhan. Input: teks ulasan. Output: Positif atau Negatif beserta keyakinan dan waktu respons.
+
+UTS menyiapkan data enam aplikasi (617.722 ulasan) sampai TF-IDF. UAS berfokus pada KAI, lalu menambahkan pelatihan, evaluasi, aplikasi, log, dan umpan balik.
+
+## Pipeline
+- **Offline:** data ulasan KAI → pembersihan dan deduplikasi → split 80:10:10 → TF-IDF (fit pada train) → latih, validasi, uji → simpan ke `models/`
+- **Online:** input → validasi → preprocessing yang sama → TF-IDF transform → prediksi → tampilan → log dan umpan balik
+
+## Data
+| Tahap | Jumlah |
+| --- | --- |
+| Ulasan KAI awal | 7.311 |
+| Setelah hapus teks kosong dan label netral | 6.521 |
+| Setelah hapus teks kosong usai preprocessing | 6.507 |
+| Setelah deduplikasi (35 kelompok konflik, 9 seri dibuang) | 5.285 |
+| Negatif / positif | 3.072 / 2.213 |
+| Train / validation / test | 4.228 / 528 / 529 |
+
 ## Fungsi berkas
 | Berkas | Fungsi |
 | --- | --- |
@@ -59,6 +80,22 @@ Aplikasi terbuka di http://localhost:8501 dan memakai model v2 jika berkasnya ad
 2. Pindahkan ulasan_kai.csv ke data/raw/.
 3. Jalankan `python train.py` (v1), lalu `python train.py --versi v2` (memakai log/umpan_balik.csv).
 
+## Hasil evaluasi (model v1, n-gram 1-2)
+| Model | Macro-F1 validation | Macro-F1 test |
+| --- | --- | --- |
+| Naive Bayes (alpha 0,1), baseline | 0,8365 | 0,8128 |
+| Logistic Regression (C=1), dipilih | 0,8653 | 0,8621 |
+
+| Confusion matrix test | Prediksi negatif | Prediksi positif |
+| --- | --- | --- |
+| Aktual negatif | 272 | 35 |
+| Aktual positif | 36 | 186 |
+
+## Validasi input dan waktu respons
+Aplikasi menolak input kosong, input tanpa kata (hanya angka, simbol, atau emoji), dan teks tanpa kata yang dikenali model. Panjang dibatasi 2.000 karakter. Keyakinan di bawah 60% diberi peringatan.
+
+Dari 17 percobaan di laptop penulis: rata-rata 7,60 ms, maksimum 35,19 ms. Prediksi pertama pada uji dari folder baru: 193,69 ms.
+
 ## Versi model
 | Versi | Perubahan | Macro-F1 validation | Macro-F1 test |
 | --- | --- | --- | --- |
@@ -74,4 +111,4 @@ Label berasal dari rating, hanya dua kelas, hanya ulasan KAI, dan lemah pada ula
 - Data: M. Isnan dan B. Pardamean, "IGAR: Indonesian Government App Review Dataset", Mendeley Data, V3, doi:10.17632/7zryc6k76z.3, CC BY 4.0. Data difilter (KAI), dimasking, dan dibersihkan.
 - Model: dilatih sendiri dari data di atas, dibagikan dengan atribusi yang sama (CC BY 4.0).
 - Pustaka: scikit-learn (BSD-3-Clause), pandas (BSD-3-Clause), joblib (BSD-3-Clause), Streamlit (Apache 2.0).
-- Bantuan AI: Claude (Anthropic) membantu menulis kode, menjalankan pelatihan awal, dan menyusun dokumentasi.
+- Bantuan AI: Claude (Anthropic) membantu menulis kode, menjalankan pelatihan awal, menyusun dokumentasi dan draf laporan, serta mencari referensi.
